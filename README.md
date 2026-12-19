@@ -1,4 +1,4 @@
-<img src="./skyline.svg" width="100%" alt="Amar Sahani — Full-stack developer. An evening train crosses the skyline at sunset.">
+<img src="./skyline.svg" width="100%" alt="Amar Sahani — Software developer. An evening train crosses the skyline at sunset.">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/amar-sahani07"><b>LinkedIn</b></a> &nbsp; · &nbsp;
