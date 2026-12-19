@@ -1,4 +1,4 @@
-<img src="./skyline.svg" width="100%" alt="Amar Sahani — Software developer. An evening train crosses the skyline at sunset.">
+<img src="./skyline.svg" width="100%" alt="Amar Sahani — Full-stack developer. An evening train crosses the skyline at sunset.">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/amar-sahani07"><b>LinkedIn</b></a> &nbsp; · &nbsp;
@@ -20,31 +20,32 @@ I study computer science at **Lovely Professional University**. Lately, I’ve b
 
 ## What I’ve built
 
-### [BigBite](https://github.com/Amar7070/BigBite_food) · Food delivery by voice
+<p align="center">
+  <a href="https://github.com/Amar7070/BigBite_food"><img src="./bigbite.svg" width="354" alt="BigBite. Order by voice and track your delivery live. BigBite finds riders within 25 km and streams the rider’s location to a map with Socket.IO. React, Node.js, Socket.IO, Gemini. Open the repository."></a>
+  <a href="https://github.com/Amar7070/RecallAI"><img src="./recallai.svg" width="354" alt="RecallAI. Ask a question and see which PDF page supports the answer. A background worker indexes your files while you keep working. TypeScript, pgvector, BullMQ. Open the repository."></a>
+  <a href="https://github.com/Amar7070/Time-Analysis-and-Productivity"><img src="./productivity.svg" width="354" alt="Time &amp; Productivity. See your week in focus scores and activity heatmaps. One active timer per user keeps two tasks from counting the same minute. React, MongoDB, Recharts. Open the repository."></a>
+  <a href="https://github.com/Amar7070/aws-self-healing-web-server"><img src="./aws.svg" width="354" alt="AWS Self-Healing Web Server. Nagios detects Nginx failures and triggers a repair through Puppet. In one EC2 test, the site came back online in 76 seconds. AWS, Terraform, Ansible. Open the repository."></a>
+</p>
 
-Say *“Add a burger to my cart”* and an AI agent updates your order. I used the Haversine formula to find riders within 25 km and Socket.IO to show the delivery live on a map.
+<p align="center">
+  <a href="https://productivity-tracker-aky.vercel.app/"><b>Try the productivity dashboard ↗</b></a>
+</p>
 
-`React` `Node.js` `Socket.IO` `LangGraph` `Gemini`
+<details>
+<summary><b>Engineering notes and source code</b></summary>
 
-### [RecallAI](https://github.com/Amar7070/RecallAI) · Search your documents
+- [**BigBite**](https://github.com/Amar7070/BigBite_food) · LangGraph and Gemini handle voice commands. The backend uses the Haversine formula to find riders within 25 km.
+- [**RecallAI**](https://github.com/Amar7070/RecallAI) · A BullMQ worker extracts text and creates embeddings. PostgreSQL stores them with pgvector for semantic search.
+- [**Time & Productivity**](https://github.com/Amar7070/Time-Analysis-and-Productivity) · Recharts shows focus scores and activity heatmaps. I use Docker and Jenkins to build and deploy the app.
+- [**AWS Self-Healing Web Server**](https://github.com/Amar7070/aws-self-healing-web-server) · Terraform provisions EC2 and Ansible configures the server. Nagios triggers a Puppet repair after a confirmed Nginx failure. A retry limit and cooldown prevent repeated restart attempts.
 
-Ask a question across your files and check the PDF pages behind the answer. I moved text extraction and embedding into a background worker so the upload request can finish while indexing continues.
-
-`TypeScript` `Express` `PostgreSQL` `pgvector` `BullMQ`
-
-### [Time & Productivity](https://github.com/Amar7070/Time-Analysis-and-Productivity) · [Try the dashboard ↗](https://productivity-tracker-aky.vercel.app/)
-
-See where your week went with focus scores and activity heatmaps. I limited each user to one running timer so two tasks can’t count the same minute.
-
-`React` `MongoDB` `Recharts` `Docker` `Jenkins`
-
-## Which cache entry should go?
-
-I built a C++ prototype for my **patented adaptive cache management system**. It uses variance to classify workloads, then scores the cached entries to decide which one to evict.
+</details>
 
 ## Problem solving
 
-[**850+ problems on LeetCode**](https://leetcode.com/u/Amar771257/) · **1,600** peak contest rating · **5 stars** in Java on HackerRank
+<p align="center">
+  <img src="./coding.svg" width="714" alt="850+ LeetCode problems solved, peak contest rating of 1,600, and 5 stars in Java on HackerRank.">
+</p>
 
 <details>
 <summary><b>Certifications</b></summary>
