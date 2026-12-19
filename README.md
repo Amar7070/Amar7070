@@ -1,4 +1,4 @@
-<img src="./skyline.svg" width="100%" alt="Amar Sahani — Software developer. An evening train crosses the skyline at sunset.">
+<img src="./skyline.svg" width="100%" alt="Amar Sahani — Full-stack developer. An evening train crosses the skyline at sunset.">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/amar-sahani07"><b>LinkedIn</b></a> &nbsp; · &nbsp;
@@ -10,6 +10,13 @@
 I study computer science at **Lovely Professional University**. Lately, I’ve been working on two kinds of search. One finds a delivery rider nearby. The other finds the right paragraph in a stack of PDFs.
 
 **Open to internships and collaborations** · [Get in touch](mailto:amarsahani0777@gmail.com)
+
+## Skills
+
+<p align="center">
+  <img src="./development.svg" width="354" alt="Languages — Java, C++, C, TypeScript, JavaScript, PHP. Frontend — React, Tailwind CSS, HTML5, CSS3, Recharts. Backend — Spring Boot, Node.js, Express, Socket.IO, BullMQ.">
+  <img src="./data-tools.svg" width="354" alt="Databases &amp; search — PostgreSQL, MongoDB, MySQL, Redis, pgvector. AI &amp; agents — LangGraph, LangChain, Gemini, Ollama. DevOps &amp; tools — Git, GitHub, Docker, Jenkins, Postman.">
+</p>
 
 ## What I’ve built
 
@@ -40,12 +47,7 @@ I built a C++ prototype for my **patented adaptive cache management system**. It
 [**850+ problems on LeetCode**](https://leetcode.com/u/Amar771257/) · **1,600** peak contest rating · **5 stars** in Java on HackerRank
 
 <details>
-<summary><b>More tools and certifications</b></summary>
-
-- **Languages** · Java, C++, C, TypeScript, JavaScript, PHP
-- **Web** · Spring Boot, Node.js, Express, React, Tailwind CSS
-- **Data** · PostgreSQL, MongoDB, MySQL, Redis
-- **Delivery** · Git, Docker, Jenkins, Postman
+<summary><b>Certifications</b></summary>
 
 [Java Spring Boot](https://drive.google.com/file/d/1suM9RJxbtIdjI81GUS_uSaHi4FNuPwRC/view?usp=sharing) · Programming Pathshala, 2025  
 [Cloud Computing](https://drive.google.com/file/d/1HowvArAJVg6y5yJDZGDs_CzkPE2JV7jM/view?usp=sharing) · NPTEL, 2025  
